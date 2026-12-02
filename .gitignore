@@ -1,0 +1,13 @@
+*
+!.gitignore
+!index.html
+!guide.css
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+!photos/
+!photos/garden.webp
+!photos/square.webp
+!photos/bahia.webp
+!photos/madrasa.webp
+!photos/tangia.webp
